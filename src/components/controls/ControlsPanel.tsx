@@ -4,6 +4,7 @@ import React from 'react';
 import { LogoUploader } from './LogoUploader';
 import { ColorPalette } from './ColorPalette';
 import { TypographySelector } from './TypographySelector';
+import { ExportActions } from './ExportActions';
 
 export const ControlsPanel = () => {
     return (
@@ -24,9 +25,7 @@ export const ControlsPanel = () => {
             </div>
 
             <div className="p-4 border-t border-gray-100 bg-gray-50">
-                <p className="text-xs text-center text-gray-400">
-                    Export feature coming soon
-                </p>
+                <ExportActions />
             </div>
         </div>
     );
